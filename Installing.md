@@ -12,3 +12,13 @@
 * Open your LocalSettings.php file and add the following line to the end of the file
 
 > wfLoadSkin( 'smfCurve' );
+
+### master
+* Download version master
+* Unzip the file then copy it into skins folder named "smfcurve2"
+* Open your LocalSettings.php file and add the following line to the end of the file
+
+> wfLoadSkin( 'smfcurve2' );
+
+* To set this as your default skin add the following to the end of the file
+>$wgDefaultSkin = 'smfcurve2';
